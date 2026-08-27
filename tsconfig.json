@@ -1,0 +1,9 @@
+{
+  "extends": "./packages/ui/tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@wildchopper/ui": ["./packages/ui/src/index.ts"]
+    }
+  },
+  "include": ["packages/ui/src", "stories/**/*.ts", "stories/**/*.tsx"]
+}
