@@ -1,0 +1,25 @@
+:root {
+    --wds-color-white: #ffffff;
+
+    --wds-color-indigo-700: #4338CA;
+    --wds-color-indigo-200: #C7D2FE;
+    --wds-color-indigo-50: #EEF2FF;
+
+    --wds-color-green-700: #15803D;
+    --wds-color-green-200: #BBF7D0;
+    --wds-color-green-50: #F0FDF4;
+
+    --wds-color-amber-700: #B45309;
+    --wds-color-amber-200: #FDE68A;
+    --wds-color-amber-50: #FFFBEB;
+
+    --wds-color-red-600: #DC2626;
+    --wds-color-red-200: #FECACA;
+    --wds-color-red-50: #FEF2F2;
+
+    --wds-color-neutral-900: #171717;
+    --wds-color-neutral-600: #525252;
+    --wds-color-neutral-200: #E6E6E6;
+
+    --wds-color-gray-50: #F9FAFB;
+}

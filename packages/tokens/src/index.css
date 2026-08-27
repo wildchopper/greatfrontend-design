@@ -1,0 +1,7 @@
+@import '@fontsource/noto-sans/400.css';
+
+@import './primitives/colors.css';
+@import './primitives/typography.css';
+@import './primitives/spacing.css';
+@import './primitives/radius.css';
+@import './semantic/tones.css';

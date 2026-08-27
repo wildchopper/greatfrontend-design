@@ -1,0 +1,21 @@
+:root {
+    --wds-tone-neutral-surface: var(--wds-color-gray-50);
+    --wds-tone-neutral-content: var(--wds-color-neutral-600);
+    --wds-tone-neutral-border: var(--wds-color-neutral-200);
+
+    --wds-tone-error-surface: var(--wds-color-red-50);
+    --wds-tone-error-content: var(--wds-color-red-600);
+    --wds-tone-error-border: var(--wds-color-red-200);
+
+    --wds-tone-warning-surface: var(--wds-color-amber-50);
+    --wds-tone-warning-content: var(--wds-color-amber-700);
+    --wds-tone-warning-border: var(--wds-color-amber-200);
+
+    --wds-tone-success-surface: var(--wds-color-green-50);
+    --wds-tone-success-content: var(--wds-color-green-700);
+    --wds-tone-success-border: var(--wds-color-green-200);
+
+    --wds-tone-brand-surface: var(--wds-color-indigo-50);
+    --wds-tone-brand-content: var(--wds-color-indigo-700);
+    --wds-tone-brand-border: var(--wds-color-indigo-200);
+}

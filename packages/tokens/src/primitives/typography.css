@@ -1,0 +1,13 @@
+:root {
+    --wds-font-family-sans: 'Noto Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --wds-font-weight-medium: 400;
+
+    --wds-font-size-xs: 0.75rem;
+    --wds-line-height-xs: 1rem;
+
+    --wds-font-size-sm: 0.875rem;
+    --wds-line-height-sm: 1.25rem;
+
+    --wds-font-size-md: 1rem;
+    --wds-line-height-md: 1.5rem;
+}
