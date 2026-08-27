@@ -1,0 +1,18 @@
+.wds-badge-preview-canvas {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 100vh;
+  padding-top: 200px;
+  background: #fff;
+}
+
+.wds-badge-preview-grid {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  align-items: center;
+  gap: 24px;
+  padding-right: 41px;
+}
