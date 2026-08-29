@@ -1,12 +1,9 @@
 .wds-badge {
-  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin: 0;
   border: 1px solid;
   border-radius: var(--wds-radius-full);
-  font-family: var(--wds-font-family-sans);
   font-weight: var(--wds-font-weight-medium);
   white-space: nowrap;
 }

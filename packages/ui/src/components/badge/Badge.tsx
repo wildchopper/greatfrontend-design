@@ -1,13 +1,13 @@
 import './Badge.css';
 
 export interface BadgeProps {
-  label?: string;
+  label: string;
   tone?: 'error' | 'warning' | 'success' | 'neutral' | 'brand';
   size?: 'small' | 'medium' | 'large';
 }
 
 export default function Badge({
-  label = 'Badge',
+  label,
   tone = 'neutral',
   size = 'medium',
 }: BadgeProps) {
