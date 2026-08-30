@@ -8,19 +8,19 @@
   white-space: nowrap;
 }
 
-.wds-badge[data-size='small'] {
+.wds-badge[data-size='sm'] {
   padding: var(--wds-spacing-2) var(--wds-spacing-6);
   font-size: var(--wds-font-size-xs);
   line-height: var(--wds-line-height-xs);
 }
 
-.wds-badge[data-size='medium'] {
+.wds-badge[data-size='md'] {
   padding: var(--wds-spacing-2) var(--wds-spacing-8);
   font-size: var(--wds-font-size-sm);
   line-height: var(--wds-line-height-sm);
 }
 
-.wds-badge[data-size='large'] {
+.wds-badge[data-size='lg'] {
   padding: var(--wds-spacing-4) var(--wds-spacing-10);
   font-size: var(--wds-font-size-sm);
   line-height: var(--wds-line-height-sm);
