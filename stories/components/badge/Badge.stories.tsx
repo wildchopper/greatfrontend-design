@@ -4,7 +4,7 @@ import { Badge } from '@wildchopper/ui';
 import './Badge.stories.css';
 
 const previewThemes = ['neutral', 'error', 'warning', 'success', 'brand'] as const;
-const previewSizes = ['small', 'medium', 'large'] as const;
+const previewSizes = ['sm', 'md', 'lg'] as const;
 
 const meta = {
   title: 'Components/Badge',
@@ -12,7 +12,7 @@ const meta = {
   args: {
     label: 'Badge',
     tone: 'neutral',
-    size: 'medium',
+    size: 'md',
   },
   argTypes: {
     label: {
@@ -24,7 +24,7 @@ const meta = {
     },
     size: {
       control: 'select',
-      options: ['small', 'medium', 'large'],
+      options: ['sm', 'md', 'lg'],
     },
   },
 } satisfies Meta<typeof Badge>;

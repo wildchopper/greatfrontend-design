@@ -1,0 +1,22 @@
+.wds-button-preview-canvas {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 112px 24px 24px;
+  background: #fff;
+}
+
+.wds-button-preview-list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.wds-button-preview-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
