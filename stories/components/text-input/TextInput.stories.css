@@ -1,0 +1,17 @@
+.wds-text-input-preview-canvas {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 112px 24px 48px;
+  background: #fff;
+}
+
+.wds-text-input-preview-content {
+  display: grid;
+  gap: 48px;
+  width: min(100%, 340px);
+  margin-inline: auto;
+}
+
+.wds-text-input-password-example {
+  width: min(360px, calc(100vw - 48px));
+}
