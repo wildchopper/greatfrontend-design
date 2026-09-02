@@ -1,0 +1,12 @@
+:root {
+  --wds-interaction-focus-color: rgb(68 76 231);
+  --wds-interaction-focus-ring:
+    0 0 0 4px rgb(68 76 231 / 0.12);
+  --wds-interaction-focus-shadow:
+    0 0 0 4px rgb(68 76 231 / 0.12),
+    0 1px 2px 0 rgb(16 24 40 / 0.05),
+    0 0 0 1px rgb(68 76 231);
+  --wds-interaction-danger-focus-shadow:
+    0 0 0 4px rgb(217 45 32 / 0.12),
+    0 0 0 1px rgb(217 45 32);
+}
