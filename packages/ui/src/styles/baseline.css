@@ -1,4 +1,4 @@
-:where(.wds-badge, .wds-button) {
+:where(.wds-badge, .wds-button, .wds-text-input) {
   box-sizing: border-box;
   margin: 0;
   padding: 0;

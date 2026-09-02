@@ -12,8 +12,7 @@
     --wds-button-hover-content: var(--wds-button-content);
     --wds-button-focus-background: var(--wds-button-background);
     --wds-button-focus-content: var(--wds-button-content);
-    --wds-button-focus-ring: 0 0 0 4px rgb(68 76 231 / 0.12);
-    --wds-button-focus-shadow: var(--wds-button-focus-ring);
+    --wds-button-focus-shadow: var(--wds-interaction-focus-ring);
     --wds-button-disabled-background: var(--wds-color-neutral-100);
     --wds-button-disabled-content: var(--wds-color-neutral-400);
     --wds-button-disabled-shadow: var(--wds-button-shadow);
@@ -57,7 +56,7 @@
     --wds-button-content: var(--wds-color-white);
     --wds-button-shadow: var(--wds-shadow-1);
     --wds-button-hover-background: var(--wds-color-indigo-800);
-    --wds-button-focus-shadow: var(--wds-shadow-1), var(--wds-button-focus-ring);
+    --wds-button-focus-shadow: var(--wds-interaction-focus-shadow);
 }
 
 .wds-button[data-hierarchy="secondary"] {
@@ -66,7 +65,7 @@
     --wds-button-shadow: var(--wds-shadow-1);
     --wds-button-hover-background: var(--wds-color-neutral-50);
     --wds-button-hover-content: var(--wds-color-neutral-950);
-    --wds-button-focus-shadow: var(--wds-shadow-1), var(--wds-button-focus-ring);
+    --wds-button-focus-shadow: var(--wds-interaction-focus-shadow);
 }
 
 .wds-button[data-hierarchy="tertiary"] {
@@ -89,7 +88,7 @@
     --wds-button-content: var(--wds-color-white);
     --wds-button-background: var(--wds-color-red-600);
     --wds-button-hover-background: var(--wds-color-red-700);
-    --wds-button-focus-ring: 0 0 0 4px rgb(217 45 32 / 0.12), 0 0 0 1px rgb(217 45 32);
+    --wds-button-focus-shadow: var(--wds-interaction-danger-focus-shadow);
     --wds-button-disabled-background: transparent;
 }
 

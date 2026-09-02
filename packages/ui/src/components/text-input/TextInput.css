@@ -1,0 +1,150 @@
+.wds-text-input {
+    --wds-text-input-field-background: var(--wds-color-neutral-50);
+    --wds-text-input-field-border: var(--wds-color-neutral-200);
+    --wds-text-input-field-content: var(--wds-color-neutral-900);
+    --wds-text-input-field-cursor: text;
+    --wds-text-input-placeholder-content: var(--wds-color-neutral-400);
+    --wds-text-input-leading-icon-content: var(--wds-color-neutral-400);
+    --wds-text-input-trailing-icon-content: var(--wds-color-neutral-400);
+    --wds-text-input-hint-content: var(--wds-color-neutral-600);
+    --wds-text-input-error-content: var(--wds-color-red-600);
+    --wds-text-input-field-shadow: none;
+    --wds-text-input-focus-border: transparent;
+    --wds-text-input-focus-shadow: var(--wds-interaction-focus-shadow);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: var(--wds-spacing-6);
+    font-size: var(--wds-font-size-sm);
+    line-height: var(--wds-line-height-sm);
+}
+
+.wds-text-input[data-invalid="true"] {
+    --wds-text-input-trailing-icon-content: var(--wds-color-red-600);
+    --wds-text-input-focus-shadow: var(--wds-interaction-danger-focus-shadow);
+}
+
+.wds-text-input[data-disabled="true"] {
+    --wds-text-input-field-background: var(--wds-color-neutral-100);
+    --wds-text-input-field-border: var(--wds-color-neutral-100);
+    --wds-text-input-field-content: var(--wds-color-neutral-400);
+    --wds-text-input-field-cursor: not-allowed;
+    --wds-text-input-placeholder-content: var(--wds-color-neutral-400);
+    --wds-text-input-leading-icon-content: var(--wds-color-neutral-400);
+    --wds-text-input-trailing-icon-content: var(--wds-color-neutral-400);
+}
+
+.wds-text-input__label {
+    color: var(--wds-color-neutral-900);
+}
+
+.wds-text-input__field {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: var(--wds-spacing-8);
+    border: 1px solid var(--wds-text-input-field-border);
+    border-radius: var(--wds-radius-rounded);
+    padding: var(--wds-spacing-10) var(--wds-spacing-14);
+    color: var(--wds-text-input-field-content);
+    background-color: var(--wds-text-input-field-background);
+    box-shadow: var(--wds-text-input-field-shadow);
+    cursor: var(--wds-text-input-field-cursor);
+}
+
+.wds-text-input__field:has(.wds-text-input__control:focus) {
+    border-color: var(--wds-text-input-focus-border);
+    box-shadow: var(--wds-text-input-focus-shadow);
+}
+
+.wds-text-input__control {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+}
+
+.wds-text-input__control::placeholder {
+    color: var(--wds-text-input-placeholder-content);
+    opacity: 1;
+}
+
+.wds-text-input__control:disabled {
+    color: var(--wds-text-input-field-content);
+    -webkit-text-fill-color: var(--wds-text-input-field-content);
+    opacity: 1;
+    cursor: not-allowed;
+}
+
+.wds-text-input__control:focus {
+    outline: none;
+}
+
+.wds-text-input__icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: var(--wds-spacing-20);
+    height: var(--wds-spacing-20);
+}
+
+.wds-text-input__icon--leading {
+    color: var(--wds-text-input-leading-icon-content);
+}
+
+.wds-text-input__icon--trailing {
+    color: var(--wds-text-input-trailing-icon-content);
+}
+
+.wds-text-input__icon > svg {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.wds-text-input__action {
+    box-sizing: border-box;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: var(--wds-spacing-24);
+    height: var(--wds-spacing-24);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: var(--wds-text-input-trailing-icon-content);
+    background: transparent;
+    cursor: pointer;
+}
+
+.wds-text-input__action:disabled {
+    cursor: not-allowed;
+}
+
+.wds-text-input__action:focus-visible {
+    border-radius: var(--wds-radius-rounded);
+    outline: 2px solid var(--wds-interaction-focus-color);
+    outline-offset: 2px;
+}
+
+.wds-text-input__hint {
+    color: var(--wds-text-input-hint-content);
+}
+
+.wds-text-input__errors {
+    display: flex;
+    flex-direction: column;
+    gap: var(--wds-spacing-2);
+}
+
+.wds-text-input__error {
+    color: var(--wds-text-input-error-content);
+}
