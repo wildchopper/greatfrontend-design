@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { Badge } from '@wildchopper/ui';
-import './Badge.stories.css';
+import { Badge } from '@wildchopper/ui'
+import './Badge.stories.css'
 
-const previewThemes = ['neutral', 'error', 'warning', 'success', 'brand'] as const;
-const previewSizes = ['sm', 'md', 'lg'] as const;
+const previewThemes = ['neutral', 'error', 'warning', 'success', 'brand'] as const
+const previewSizes = ['sm', 'md', 'lg'] as const
 
 const meta = {
   title: 'Components/Badge',
@@ -27,13 +27,13 @@ const meta = {
       options: ['sm', 'md', 'lg'],
     },
   },
-} satisfies Meta<typeof Badge>;
+} satisfies Meta<typeof Badge>
 
-export default meta;
+export default meta
 
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<typeof meta>
 
-export const Playground: Story = {};
+export const Playground: Story = {}
 
 export const Preview: Story = {
   parameters: {
@@ -53,4 +53,4 @@ export const Preview: Story = {
       </div>
     </main>
   ),
-};
+}

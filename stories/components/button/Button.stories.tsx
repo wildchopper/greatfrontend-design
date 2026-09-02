@@ -1,7 +1,7 @@
-import type { Meta, StoryObj } from '@storybook/react-vite';
+import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { Button } from '@wildchopper/ui';
-import './Button.stories.css';
+import { Button } from '@wildchopper/ui'
+import './Button.stories.css'
 
 const previewHierarchies = [
   'primary',
@@ -10,7 +10,7 @@ const previewHierarchies = [
   'link-color',
   'link-gray',
   'destructive',
-] as const;
+] as const
 
 function StarIcon() {
   return (
@@ -28,7 +28,7 @@ function StarIcon() {
         fill="currentColor"
       />
     </svg>
-  );
+  )
 }
 
 const meta = {
@@ -68,13 +68,13 @@ const meta = {
       control: false,
     },
   },
-} satisfies Meta<typeof Button>;
+} satisfies Meta<typeof Button>
 
-export default meta;
+export default meta
 
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<typeof meta>
 
-export const Playground: Story = {};
+export const Playground: Story = {}
 
 export const Preview: Story = {
   parameters: {
@@ -112,4 +112,4 @@ export const Preview: Story = {
       </div>
     </main>
   ),
-};
+}

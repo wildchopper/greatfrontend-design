@@ -1,32 +1,32 @@
-import type { ComponentPropsWithoutRef, ReactNode } from 'react';
+import type { ComponentPropsWithoutRef, ReactNode } from 'react'
 
-import './Button.css';
+import './Button.css'
 
-type NativeButtonProps = Omit<ComponentPropsWithoutRef<'button'>, 'children'>;
+type NativeButtonProps = Omit<ComponentPropsWithoutRef<'button'>, 'children'>
 
 type ButtonDesignProps = {
-    hierarchy?: 'primary' | 'secondary' | 'tertiary' | 'link-color' | 'link-gray' | 'destructive';
-    size?: 'md' | 'lg' | 'xl' | '2xl';
-};
+    hierarchy?: 'primary' | 'secondary' | 'tertiary' | 'link-color' | 'link-gray' | 'destructive'
+    size?: 'md' | 'lg' | 'xl' | '2xl'
+}
 
 type ButtonWithLabelProps = NativeButtonProps & ButtonDesignProps & {
-    iconOnly?: false;
-    children: ReactNode;
-    leftIcon?: ReactNode;
-    rightIcon?: ReactNode;
-    icon?: never;
-};
+    iconOnly?: false
+    children: ReactNode
+    leftIcon?: ReactNode
+    rightIcon?: ReactNode
+    icon?: never
+}
 
 type IconOnlyButtonProps = NativeButtonProps & ButtonDesignProps & {
-    iconOnly: true;
-    icon: ReactNode;
-    children?: never;
-    leftIcon?: never;
-    rightIcon?: never;
-    'aria-label': string;
-};
+    iconOnly: true
+    icon: ReactNode
+    children?: never
+    leftIcon?: never
+    rightIcon?: never
+    'aria-label': string
+}
 
-export type ButtonProps = ButtonWithLabelProps | IconOnlyButtonProps;
+export type ButtonProps = ButtonWithLabelProps | IconOnlyButtonProps
 
 export default function Button({
     children,
@@ -42,7 +42,7 @@ export default function Button({
 }: ButtonProps) {
     const buttonClassName = className
         ? `wds-button ${className}`
-        : 'wds-button';
+        : 'wds-button'
 
     return (
         <button
@@ -73,5 +73,5 @@ export default function Button({
                 </>
             )}
         </button>
-    );
+    )
 }
