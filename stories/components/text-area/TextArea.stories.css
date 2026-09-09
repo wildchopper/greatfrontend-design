@@ -1,0 +1,30 @@
+.wds-text-area-playground {
+  width: min(340px, calc(100vw - 48px));
+}
+
+.wds-text-area-preview-canvas {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding-top: 112px;
+  background: #fff;
+}
+
+.wds-text-area-preview-content {
+  display: grid;
+  gap: 32px;
+  width: min(100%, 340px);
+  margin-inline: auto;
+}
+
+.wds-text-area-preview-content > .wds-text-area {
+  height: 160px;
+}
+
+.wds-text-area-preview-content .wds-text-area__control {
+  height: 108px;
+  min-height: 108px;
+}
+
+.wds-text-area-preview-content .wds-text-area__counter {
+  margin-top: auto;
+}
