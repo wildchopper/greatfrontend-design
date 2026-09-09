@@ -181,8 +181,8 @@ export default function TextInput({
 
       {hasErrors ? (
         <div className="wds-text-input__errors" id={errorId}>
-          {errors.map((error, index) => (
-            <span className="wds-text-input__error" key={`${index}-${error}`}>
+          {errors.map((error) => (
+            <span className="wds-text-input__error" key={error}>
               {error}
             </span>
           ))}
