@@ -11,3 +11,9 @@ export type {
   TextInputProps,
   TextInputType,
 } from './components/text-input/TextInput'
+
+export { default as TextArea } from './components/text-area/TextArea'
+export type {
+  TextAreaProps,
+  TextAreaResize,
+} from './components/text-area/TextArea'
