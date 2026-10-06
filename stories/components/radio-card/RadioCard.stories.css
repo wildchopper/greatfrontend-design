@@ -1,0 +1,34 @@
+.wds-radio-card-preview {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  background: #fff;
+}
+
+.wds-radio-card-preview__content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: max-content;
+  min-width: 0;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.wds-radio-card-preview__group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.wds-radio-card-preview__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
