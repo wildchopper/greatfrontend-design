@@ -49,7 +49,7 @@
   margin: 0;
   padding: var(--wds-spacing-12) var(--wds-spacing-14);
   border: 1px solid var(--wds-text-area-field-border);
-  border-radius: var(--wds-radius-rounded);
+  border-radius: var(--wds-radius-md);
   color: var(--wds-text-area-field-content);
   background-color: var(--wds-text-area-field-background);
   font: inherit;
@@ -95,7 +95,7 @@
 .wds-text-area__counter {
   align-self: flex-end;
   color: var(--wds-text-area-counter-content);
-  font-size: var(--wds-font-size-xs);
-  line-height: var(--wds-line-height-xs);
+  font-size: var(--wds-font-size-sm);
+  line-height: var(--wds-line-height-sm);
   white-space: nowrap;
 }

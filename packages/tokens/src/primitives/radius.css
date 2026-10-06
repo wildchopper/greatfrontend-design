@@ -1,4 +1,6 @@
 :root {
     --wds-radius-rounded: 4px;
+    --wds-radius-md: 6px;
+    --wds-radius-lg: 8px;
     --wds-radius-full: 9999px;
 }
