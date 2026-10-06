@@ -20,3 +20,9 @@ export type {
   TextAreaProps,
   TextAreaResize,
 } from './components/text-area/TextArea'
+
+export { default as RadioCard } from './components/radio-card/RadioCard'
+export type {
+  RadioCardProps,
+  RadioCardSize,
+} from './components/radio-card/RadioCard'

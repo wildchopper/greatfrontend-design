@@ -9,4 +9,6 @@
   --wds-interaction-danger-focus-shadow:
     0 0 0 4px rgb(217 45 32 / 0.12),
     0 0 0 1px rgb(217 45 32);
+
+  --wds-interaction-selected-color: var(--wds-color-indigo-600);
 }

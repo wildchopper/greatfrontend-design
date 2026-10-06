@@ -1,0 +1,94 @@
+.wds-radio-card {
+    --wds-radio-card-size-padding: 0;
+    --wds-color-border: var(--wds-color-neutral-200);
+    --wds-radio-card-inline-gap: var(--wds-spacing-4);
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--wds-radio-card-size-padding);
+    border: 1px solid var(--wds-color-border);
+    border-radius: var(--wds-radius-rounded);
+    gap: var(--wds-radio-card-inline-gap);
+}
+
+.wds-radio-card[data-icon-only='true'] {
+    width: var(--wds-radio-card-size-icon-only);
+    height: var(--wds-radio-card-size-icon-only);
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.wds-radio-card__control {
+    position: absolute;
+    appearance: none;
+}
+
+.wds-radio-card__icon {
+    --wds-icon-container-size: var(--wds-spacing-20);
+}
+
+.wds-radio-card:is([data-size='xl'], [data-size='2xl']) .wds-radio-card__icon {
+    --wds-icon-container-size: var(--wds-spacing-24);
+}
+
+.wds-radio-card:hover {
+    background-color: var(--wds-color-neutral-50);
+}
+
+.wds-radio-card:has(.wds-radio-card__control:checked) {
+    border-color: var(--wds-interaction-selected-color);
+}
+
+.wds-radio-card:has(.wds-radio-card__control:focus-visible) {
+    border-color: transparent;
+    box-shadow: var(--wds-interaction-focus-shadow);
+}
+
+.wds-radio-card:has(.wds-radio-card__control:disabled) {
+    color: var(--wds-color-neutral-400);
+    background-color: var(--wds-color-neutral-100);
+    border-color: var(--wds-color-border);
+    box-shadow: none;
+    cursor: not-allowed;
+    border: none;
+}
+
+.wds-radio-card[data-size='sm'] {
+    --wds-radio-card-size-icon-only: calc(var(--wds-line-height-sm) + var(--wds-spacing-8) * 2 + 2px);
+    --wds-radio-card-size-padding: var(--wds-spacing-8) var(--wds-spacing-12);
+    font-size: var(--wds-font-size-sm);
+    line-height: var(--wds-line-height-sm);
+}
+
+.wds-radio-card[data-size='md'] {
+    --wds-radio-card-size-icon-only: calc(var(--wds-line-height-md) + var(--wds-spacing-10) * 2 + 2px);
+    --wds-radio-card-size-padding: var(--wds-spacing-10) var(--wds-spacing-16);
+    font-size: var(--wds-font-size-md);
+    line-height: var(--wds-line-height-md);
+    --wds-radio-card-inline-gap: var(--wds-spacing-6);
+}
+
+.wds-radio-card[data-size='lg'] {
+    --wds-radio-card-size-icon-only: calc(var(--wds-line-height-md) + var(--wds-spacing-12) * 2 + 2px);
+    --wds-radio-card-size-padding: var(--wds-spacing-12) var(--wds-spacing-20);
+    font-size: var(--wds-font-size-md);
+    line-height: var(--wds-line-height-md);
+    --wds-radio-card-inline-gap: var(--wds-spacing-6);
+}
+
+.wds-radio-card[data-size='xl'] {
+    --wds-radio-card-size-icon-only: calc(var(--wds-line-height-lg) + var(--wds-spacing-16) * 2 + 2px);
+    --wds-radio-card-size-padding: var(--wds-spacing-16) var(--wds-spacing-24);
+    font-size: var(--wds-font-size-lg);
+    line-height: var(--wds-line-height-lg);
+    --wds-radio-card-inline-gap: var(--wds-spacing-10);
+}
+
+.wds-radio-card[data-size='2xl'] {
+    --wds-radio-card-size-icon-only: calc(var(--wds-line-height-lg) + var(--wds-spacing-20) * 2 + 2px);
+    --wds-radio-card-size-padding: var(--wds-spacing-20) var(--wds-spacing-28);
+    font-size: var(--wds-font-size-lg);
+    line-height: var(--wds-line-height-lg);
+    --wds-radio-card-inline-gap: var(--wds-spacing-10);
+}
