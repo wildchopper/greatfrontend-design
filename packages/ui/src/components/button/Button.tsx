@@ -1,5 +1,7 @@
 import type { ComponentPropsWithoutRef, ReactNode } from 'react'
 
+import Icon from '../icon/Icon'
+
 import './Button.css'
 
 type NativeButtonProps = Omit<ComponentPropsWithoutRef<'button'>, 'children'>
@@ -54,21 +56,15 @@ export default function Button({
             data-icon-only={iconOnly ? 'true' : undefined}
         >
             {iconOnly ? (
-                <span className="wds-button__icon" aria-hidden="true">
-                    {icon}
-                </span>
+                <Icon icon={icon} className="wds-button__icon" />
             ) : (
                 <>
                     {leftIcon && (
-                        <span className="wds-button__icon" aria-hidden="true">
-                            {leftIcon}
-                        </span>
+                        <Icon icon={leftIcon} className="wds-button__icon" />
                     )}
                     <span>{children}</span>
                     {rightIcon && (
-                        <span className="wds-button__icon" aria-hidden="true">
-                            {rightIcon}
-                        </span>
+                        <Icon icon={rightIcon} className="wds-button__icon" />
                     )}
                 </>
             )}

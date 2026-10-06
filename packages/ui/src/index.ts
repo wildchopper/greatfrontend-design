@@ -1,5 +1,8 @@
 import './index.css'
 
+export { default as Icon } from './components/icon/Icon'
+export type { IconProps } from './components/icon/Icon'
+
 export { default as Badge } from './components/badge/Badge'
 export type { BadgeProps } from './components/badge/Badge'
 

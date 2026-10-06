@@ -1,8 +1,6 @@
 .wds-button {
     --wds-button-size-padding: 0;
     --wds-button-size-gap: 0;
-    --wds-button-size-icon-container: var(--wds-spacing-20);
-    --wds-button-size-icon: var(--wds-spacing-16);
     --wds-button-size-icon-only-padding: 0;
     --wds-button-padding: var(--wds-button-size-padding);
     --wds-button-background: transparent;
@@ -31,20 +29,18 @@
 }
 
 .wds-button__icon {
-    display: inline-flex;
-    flex: 0 0 auto;
-    align-items: center;
-    justify-content: center;
-    width: var(--wds-button-size-icon-container);
-    height: var(--wds-button-size-icon-container);
+    --wds-icon-container-size: var(--wds-spacing-20);
+    --wds-icon-size: var(--wds-spacing-16);
+}
+
+.wds-button[data-size="2xl"] .wds-button__icon {
+    --wds-icon-container-size: var(--wds-spacing-24);
+    --wds-icon-size: var(--wds-spacing-20);
 }
 
 .wds-button__icon > svg {
-    display: block;
-    width: var(--wds-button-size-icon);
-    height: var(--wds-button-size-icon);
-    max-width: 100%;
-    max-height: 100%;
+    width: var(--wds-icon-size);
+    height: var(--wds-icon-size);
 }
 
 .wds-button[data-icon-only="true"] {
@@ -145,8 +141,6 @@
 .wds-button[data-size="2xl"] {
     --wds-button-size-padding: var(--wds-spacing-16) var(--wds-spacing-24);
     --wds-button-size-gap: var(--wds-spacing-10);
-    --wds-button-size-icon-container: var(--wds-spacing-24);
-    --wds-button-size-icon: var(--wds-spacing-20);
     --wds-button-size-icon-only-padding: var(--wds-spacing-16);
     font-size: var(--wds-font-size-lg);
     line-height: var(--wds-line-height-lg);

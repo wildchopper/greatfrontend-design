@@ -4,6 +4,8 @@ import {
   type ComponentPropsWithoutRef,
   type ReactNode,
 } from 'react'
+import Icon from '../icon/Icon'
+
 import './TextInput.css'
 
 export type TextInputType =
@@ -134,12 +136,10 @@ export default function TextInput({
 
       <div className="wds-text-input__field">
         {variant === 'icon-leading' && (
-          <span
+          <Icon
+            icon={leadingIcon}
             className="wds-text-input__icon wds-text-input__icon--leading"
-            aria-hidden="true"
-          >
-            {leadingIcon}
-          </span>
+          />
         )}
 
         <input
@@ -162,20 +162,16 @@ export default function TextInput({
               setIsPasswordVisible((visible) => !visible)
             }}
           >
-            <span
+            <Icon
+              icon={passwordActionIcon}
               className="wds-text-input__icon wds-text-input__icon--trailing"
-              aria-hidden="true"
-            >
-              {passwordActionIcon}
-            </span>
+            />
           </button>
         ) : trailingIcon ? (
-          <span
+          <Icon
+            icon={trailingIcon}
             className="wds-text-input__icon wds-text-input__icon--trailing"
-            aria-hidden="true"
-          >
-            {trailingIcon}
-          </span>
+          />
         ) : undefined}
       </div>
 

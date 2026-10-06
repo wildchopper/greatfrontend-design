@@ -1,0 +1,27 @@
+.wds-icon {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: var(--wds-icon-container-size, auto);
+  height: var(--wds-icon-container-size, auto);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 0;
+}
+
+.wds-icon > svg {
+  display: block;
+  flex-shrink: 0;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+}
+
+.wds-icon[data-sized='true'] > svg {
+  width: var(--wds-icon-size);
+  height: var(--wds-icon-size);
+}
